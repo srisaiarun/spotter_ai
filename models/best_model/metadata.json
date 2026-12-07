@@ -1,0 +1,93 @@
+{
+    "model_name": "RPM_No_Annual",
+    "algorithm": "CatBoostRegressor",
+    "target": "posted_rate / distance",
+    "feature_set": "core",
+    "feature_selection": "no_annual",
+    "training_records": 48000,
+    "training_start": "2025-01-01",
+    "training_end": "2025-10-31",
+    "feature_count": 33,
+    "feature_names": [
+        "pickup",
+        "delivery",
+        "equipment",
+        "route",
+        "equipment_route",
+        "distance",
+        "log_distance",
+        "weight",
+        "log_weight",
+        "weight_invalid",
+        "weight_missing",
+        "weight_per_mile",
+        "distance_weight",
+        "pickup_lat",
+        "pickup_lon",
+        "delivery_lat",
+        "delivery_lon",
+        "latitude_difference",
+        "longitude_difference",
+        "absolute_latitude_difference",
+        "absolute_longitude_difference",
+        "haversine_distance",
+        "distance_ratio",
+        "distance_difference",
+        "midpoint_latitude",
+        "midpoint_longitude",
+        "day",
+        "day_of_week",
+        "is_weekend",
+        "is_month_start",
+        "is_month_end",
+        "weekday_sin",
+        "weekday_cos"
+    ],
+    "categorical_features": [
+        "pickup",
+        "delivery",
+        "equipment",
+        "route",
+        "equipment_route"
+    ],
+    "hyperparameters": {
+        "iterations": 183,
+        "learning_rate": 0.05,
+        "depth": 7,
+        "loss_function": "RMSE",
+        "l2_leaf_reg": 5,
+        "random_seed": 42,
+        "thread_count": 4,
+        "verbose": false,
+        "allow_writing_files": false
+    },
+    "evaluation_results": [
+        {
+            "Evaluation": "September Validation",
+            "MAE": 98.53525787296206,
+            "RMSE": 612.397687974862,
+            "MAPE": 4.104649835368988,
+            "WAPE": 4.094760720771943,
+            "R2": 0.8383840177036858,
+            "Bias": -19.018851012040265
+        },
+        {
+            "Evaluation": "October Independent Test",
+            "MAE": 103.25306627556658,
+            "RMSE": 646.083311709645,
+            "MAPE": 4.894334649716948,
+            "WAPE": 4.340094013366064,
+            "R2": 0.8213454677123787,
+            "Bias": -26.850089989382703
+        },
+        {
+            "Evaluation": "Unseen City Holdout",
+            "MAE": 112.6806648089532,
+            "RMSE": 592.5661008517459,
+            "MAPE": 4.0780073596757065,
+            "WAPE": 4.492056901569421,
+            "R2": 0.8486363407644105,
+            "Bias": -29.46281195925414
+        }
+    ]
+}

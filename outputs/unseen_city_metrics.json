@@ -1,0 +1,22 @@
+{
+    "heldout_cities": [
+        "Bakersfield",
+        "Hartford",
+        "Memphis",
+        "New York",
+        "San Antonio",
+        "Toledo",
+        "Tulsa",
+        "Washington"
+    ],
+    "training_records": 28431,
+    "testing_records": 1228,
+    "metrics": {
+        "MAE": 112.6806648089532,
+        "RMSE": 592.5661008517459,
+        "MAPE": 4.0780073596757065,
+        "WAPE": 4.492056901569421,
+        "R2": 0.8486363407644105,
+        "Bias": -29.46281195925414
+    }
+}

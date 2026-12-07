@@ -1,0 +1,48 @@
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# CatBoost temporary files
+catboost_info/
+
+# Temporary and backup files
+*.tmp
+*.bak
+models/best_model_backup
+
+# Training datasets
+data/train_test.csv
+data/validation.csv
+
+# Reproducible model artifacts
+models/best_model/*.cbm
+models/best_model/*.joblib
+
+# Row-level internal evaluation data
+outputs/internal_validation_predictions.csv
+outputs/optimized_validation_predictions.csv
+outputs/residual_analysis.csv
+outputs/october_test_predictions.csv
+outputs/unseen_city_predictions.csv
